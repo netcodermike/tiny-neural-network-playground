@@ -7,7 +7,7 @@ Train a two-layer neural network on XOR and inspect its decision boundary and lo
 ## What it does
 
 - Actual forward/backpropagation
-- XOR decision boundary and cross-entropy loss
+- XOR decision boundary and a loss chart with a checkpoint after every training batch
 - Deterministic initialization and weight export
 
 ## Requirements
@@ -22,7 +22,7 @@ npm test
 npm start
 ```
 
-Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Start audio with an explicit button click.
+Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Train in batches to add checkpoints to the loss chart. Reset restores the deterministic starting weights and clears the checkpoints.
 
 ## Usage and examples
 
